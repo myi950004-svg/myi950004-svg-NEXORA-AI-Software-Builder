@@ -1,0 +1,9 @@
+{
+  "appId": "com.nexora.nworkoutandhydration",
+  "appName": "N workout and hydration",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
