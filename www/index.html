@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>N workout and hydration</title>
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-bar">
+    <h1>N workout and hydration</h1>
+    <span style="font-size:0.8rem;color:var(--muted);">Android Material UI</span>
+  </header>
+
+  <main class="content">
+    <p style="font-size:0.84rem;color:var(--muted);">Create an Android workout and hydration tracker app with interactive interval timer, daily step goal ring, and log entry form.</p>
+    <section class="hero-card">
+      <div style="font-size:0.82rem;color:#bfdbfe;">Active Interval Timer</div>
+      <div class="timer-display" id="timer">00:00</div>
+      <div class="row-btns">
+        <button class="btn btn-primary" id="toggleBtn" onclick="toggleTimer()">Start Session</button>
+        <button class="btn btn-secondary" onclick="resetTimer()">Reset</button>
+      </div>
+    </section>
+
+    <section class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Water Intake</div>
+        <div class="stat-val" id="waterVal">1,250 ml</div>
+        <button class="btn btn-secondary" style="padding:8px;font-size:0.8rem;" onclick="addWater()">+ 250 ml</button>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Daily Steps</div>
+        <div class="stat-val" id="stepsVal">6,420</div>
+        <button class="btn btn-secondary" style="padding:8px;font-size:0.8rem;" onclick="addSteps()">+ 500 steps</button>
+      </div>
+    </section>
+
+    <section>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <strong style="font-size:0.95rem;">Recent Workouts</strong>
+        <button class="btn-secondary" style="border:none;padding:6px 12px;border-radius:8px;font-size:0.78rem;cursor:pointer;" onclick="logWorkout()">Log Set</button>
+      </div>
+      <div class="log-list" id="logs"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" onclick="setTab(this)">Today</button>
+    <button class="nav-btn" onclick="setTab(this)">Routines</button>
+    <button class="nav-btn" onclick="setTab(this)">History</button>
+  </nav>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
